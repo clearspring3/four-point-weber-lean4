@@ -1,0 +1,17 @@
+name = "FourPointWeber"
+version = "1.0.0"
+defaultTargets = ["Challenge", "Solution"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+
+[[lean_lib]]
+name = "Weber"
+roots = ["WeberAlt", "WeberBridge", "WeberCGEOSOS", "WeberCOUT0", "WeberCP2XY1", "WeberCP2XY2", "WeberCSOSTAIL1", "WeberCSOSTAIL2", "WeberCSOSTAIL3", "WeberCoeffs", "WeberConvert", "WeberCoordinates", "WeberDirectional", "WeberEndpoint", "WeberFirst", "WeberFull", "WeberGEOSOS", "WeberGram", "WeberHorner", "WeberLimit", "WeberLink", "WeberMixProof", "WeberModel", "WeberNumerator", "WeberOUT0", "WeberP2XY1", "WeberP2XY2", "WeberPack", "WeberPhysical", "WeberProof", "WeberRealize", "WeberRegion", "WeberRows", "WeberSOSTAIL1", "WeberSOSTAIL2", "WeberSOSTAIL3", "WeberScale", "WeberSecond", "WeberSharp", "WeberSharpCase", "WeberSlope", "WeberSorted", "WeberVector", "WeberWeights", "WeberXYProof", "WeberXZ", "WeberXZ1", "WeberXZ2", "WeberXZBase", "WeberXZProof", "WeberYZ0", "WeberYZ1", "WeberYZ2", "WeberYZProof"]
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"

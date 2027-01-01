@@ -1,0 +1,150 @@
+2027-01-01 | Lean 4.36.0 | 54 modules rebuilt from source in batches
+Selected build output (module names and axiom reports)
+
+WeberPack
+'Weber.Pack.packed_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeberBridge
+'Weber.Pack.Cert.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeberMixProof
+'Weber.Pack.mix_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeberXYProof
+'Weber.Pack.xy_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeberXZProof
+'Weber.Pack.xz_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeberYZProof
+'Weber.Pack.yz_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeberFirst
+'Weber.Pack.first_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeberHorner
+'Weber.Pack.HP.cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeberXZBase
+'Weber.Pack.residualXZBase' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeberXZ1
+'Weber.Pack.residualXZ1' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeberXZ2
+'Weber.Pack.residualXZ2' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeberYZ0
+'Weber.Pack.residualYZ0' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeberYZ1
+'Weber.Pack.residualYZ1' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeberYZ2
+'Weber.Pack.residualYZ2' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeberCoeffs
+'Weber.Pack.coeffXZBase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weber.Pack.coeffXZ1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weber.Pack.coeffXZ2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weber.Pack.coeffYZ0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weber.Pack.coeffYZ1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weber.Pack.coeffYZ2' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeberSecond
+'Weber.Pack.second_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeberSharp
+'Weber.Pack.sharp_interp' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeberScale
+'Weber.Pack.harmonic_to_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeberProof
+'Weber.harmonic_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weber.comparison_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weber.ratio_chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weber.ratio_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weber.geometric_constraint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weber.positive_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeberAlt
+'Weber.Pack.alt_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weber.Pack.alt_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weber.Pack.alternative_to_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeberGEOSOS
+'Weber.Pack.residualGEOSOS' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeberCGEOSOS
+'Weber.Pack.coeffGEOSOS' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeberOUT0
+'Weber.Pack.residualOUT0' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeberCOUT0
+'Weber.Pack.coeffOUT0' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeberP2XY1
+'Weber.Pack.residualP2XY1' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeberCP2XY1
+'Weber.Pack.coeffP2XY1' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeberP2XY2
+'Weber.Pack.residualP2XY2' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeberCP2XY2
+'Weber.Pack.coeffP2XY2' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeberSOSTAIL1
+'Weber.Pack.residualSOSTAIL1' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeberCSOSTAIL1
+'Weber.Pack.coeffSOSTAIL1' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeberSOSTAIL2
+'Weber.Pack.residualSOSTAIL2' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeberCSOSTAIL2
+'Weber.Pack.coeffSOSTAIL2' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeberSOSTAIL3
+'Weber.Pack.residualSOSTAIL3' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeberCSOSTAIL3
+'Weber.Pack.coeffSOSTAIL3' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeberConvert
+'Weber.Pack.chord_to_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weber.Pack.sharp_to_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weber.Pack.simple_to_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeberCoordinates
+'Weber.plus_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weber.minus_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeberEndpoint
+'Weber.disc1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weber.disc0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weber.disc2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weber.disc3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weber.discr_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weber.endpoint_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeberNumerator
+'Weber.Pack.margin_numerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weber.Pack.cut_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weber.Pack.numerator_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeberSlope
+'Weber.endpoint_difficult' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weber.slope_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weber.endpoint_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weber.endpoint_unscale' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeberPhysical
+'Weber.endpoint_physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeberSharpCase
+'Weber.Pack.sharp_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeberVector
+'Weber.vector_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeberWeights
+'Weber.strict_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weber.moment_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weber.exclude_positive_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeberXZ
+WeberRows
+'Weber.Frame.choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weber.Frame.alternative' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeberLimit
+'Weber.Pack.first_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeberModel
+'Weber.Frame.caseI' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeberRegion
+'Weber.Pack.second_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weber.Frame.caseII' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeberRealize
+'Weber.realize_minus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weber.realize_plus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weber.all_scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeberGram
+'Weber.gram_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeberLink
+'Weber.link' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeberSorted
+'Weber.sorted_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeberFull
+'Weber.full_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeberDirectional
+'Mathoverflow516643.directional_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Independent Python checks
+simpleV exact identities OK
+xyharm exact identities OK
+negpoly exact identities OK
+negF exact identities OK
+All certificates passed for x+w>=2
+8 exact vector expansion checks passed
+All exact polynomial checks passed

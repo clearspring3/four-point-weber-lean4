@@ -1,0 +1,54 @@
+version: v0.4
+project:
+  name: Directional cocoercivity for four unit vectors
+  description: >-
+    We prove the full norm inequality in MathOverflow 516643 for four unit
+    vectors whose convex hull contains zero, assuming the stated segment
+    avoids the four doubled sites. The result holds for every parameter
+    in the closed unit interval in every finite dimension.
+  authors:
+  - Chapman Voris
+  license: Apache-2.0
+  responsible_maintainers:
+  - Chapman Voris
+classification:
+  arxiv:
+  - math.CA
+  msc2020:
+  - 26D15
+sources:
+- title: Directional cocoercivity for four unit vectors
+  type: original-proof
+  relationship: other
+  location: Proof.md
+  note: >-
+    Original proof using complementary convex weights, opposite-edge
+    inner products and polynomial certificates for the scalar bounds.
+- title: Directional cocoercivity of a four-point Fermat-Weber functional
+  authors:
+  - Paradox
+  type: web discussion
+  relationship: background
+  note: >-
+    Original proof of the full conjecture in the equivalent norm formulation
+    stated by the questioner. The source poses the problem.
+  id: https://mathoverflow.net/questions/516643
+related_formalizations:
+- id: https://github.com/google-deepmind/formal-conjectures/pull/13268
+  relationship: builds-on
+  note: Uses the proposed theorem statement under Apache-2.0 with standalone imports.
+- id: https://github.com/Ranbaixin/four-point-weber
+  relationship: builds-on
+  note: Uses the opposite-edge symmetry in the endpoint work. No code is imported.
+automation:
+  methods:
+  - method: agent
+    framework: OpenAI Codex
+  tool_setup: Lean 4.36.0 with Mathlib. Exact polynomial certificates checked in Lean and separately in Python.
+review:
+  status: self-assessed
+scope:
+  summary: Full proposed directional bound. One intentional placeholder in the comparator challenge.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
