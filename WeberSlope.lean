@@ -1,5 +1,9 @@
-import WeberProof
-import WeberEndpoint
+module
+
+public import WeberProof
+public import WeberEndpoint
+
+@[expose] public section
 
 namespace Weber
 theorem endpoint_difficult (x z y w k : ℝ)

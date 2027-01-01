@@ -1,8 +1,13 @@
-import Mathlib.Analysis.Convex.Hull
-import Mathlib.Analysis.InnerProductSpace.Basic
-import Mathlib.Tactic.LinearCombination
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.Analysis.Convex.Hull
+public import Mathlib.Analysis.InnerProductSpace.Basic
+public import Mathlib.Tactic.LinearCombination
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Ring
+
+@[expose] public section
+
 open scoped RealInnerProductSpace
 namespace Weber
 variable {V : Type*} [NormedAddCommGroup V] [InnerProductSpace ℝ V]

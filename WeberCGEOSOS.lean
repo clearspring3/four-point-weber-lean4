@@ -1,5 +1,10 @@
-import WeberSharp
-import WeberGEOSOS
+module
+
+public import WeberSharp
+public import WeberGEOSOS
+
+@[expose] public section
+
 namespace Weber.Pack
 set_option maxHeartbeats 4000000
 set_option maxRecDepth 8192

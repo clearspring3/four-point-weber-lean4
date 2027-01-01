@@ -1,4 +1,9 @@
-import WeberHorner
+module
+
+public import WeberHorner
+
+@[expose] public section
+
 namespace Weber.Pack
 set_option maxHeartbeats 5000000
 noncomputable def sharpTarget (x y z w h A p q lo b F : ℝ) : ℝ :=

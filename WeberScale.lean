@@ -1,7 +1,12 @@
-import Mathlib.Tactic.FieldSimp
-import WeberFirst
-import WeberSecond
-import WeberSharp
+module
+
+public import Mathlib.Tactic.FieldSimp
+public import WeberFirst
+public import WeberSecond
+public import WeberSharp
+
+@[expose] public section
+
 namespace Weber.Pack
 set_option maxHeartbeats 6000000
 

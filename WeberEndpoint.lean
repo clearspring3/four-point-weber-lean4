@@ -1,8 +1,13 @@
-import Mathlib.Tactic.Ring
-import Mathlib.Tactic.Positivity
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.Linarith
-import Mathlib.Basic.Real.Basic
+module
+
+public import Mathlib.Tactic.Ring
+public import Mathlib.Tactic.Positivity
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Basic.Real.Basic
+
+@[expose] public section
+
 namespace Weber
 noncomputable def dh (X Z W U V R : ℝ) : ℝ :=
   let K := (X*V*R)^2+(Z*U*R)^2+(U*V*R)^2+(W*U*V)^2

@@ -1,11 +1,16 @@
-import WeberCP2XY2
-import WeberCP2XY1
-import WeberCOUT0
-import WeberCGEOSOS
-import WeberCSOSTAIL1
-import WeberCSOSTAIL2
-import WeberCSOSTAIL3
-import WeberSharp
+module
+
+public import WeberCP2XY2
+public import WeberCP2XY1
+public import WeberCOUT0
+public import WeberCGEOSOS
+public import WeberCSOSTAIL1
+public import WeberCSOSTAIL2
+public import WeberCSOSTAIL3
+public import WeberSharp
+
+@[expose] public section
+
 namespace Weber.Pack
 set_option maxHeartbeats 3000000
 theorem sharp_case (i j a t r : Real) (hr : 0 <= r) (hi0 : 0 <= i) (hj0 : 0 <= j)

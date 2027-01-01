@@ -1,4 +1,9 @@
-import WeberBridge
+module
+
+public import WeberBridge
+
+@[expose] public section
+
 namespace Weber.Pack
 
 inductive HP where

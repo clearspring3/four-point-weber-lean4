@@ -6,7 +6,7 @@
       "name": "Voris, Chapman"
     }
   ],
-  "license": "Apache-2.0",
+  "license": "apache-2.0",
   "description": "Lean 4 proof of the full inequality in MathOverflow 516643 with exact polynomial certificates. Directed by Chapman Voris with mathematical and formal proof development by OpenAI Codex.",
   "keywords": [
     "Lean 4",

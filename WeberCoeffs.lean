@@ -1,9 +1,13 @@
-import WeberXZBase
-import WeberXZ1
-import WeberXZ2
-import WeberYZ0
-import WeberYZ1
-import WeberYZ2
+module
+
+public import WeberXZBase
+public import WeberXZ1
+public import WeberXZ2
+public import WeberYZ0
+public import WeberYZ1
+public import WeberYZ2
+
+@[expose] public section
 
 namespace Weber.Pack
 set_option maxHeartbeats 4000000

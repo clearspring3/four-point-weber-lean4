@@ -1,4 +1,9 @@
-import WeberLimit
+module
+
+public import WeberLimit
+
+@[expose] public section
+
 namespace Weber.Pack
 theorem alternative_weak (x y z w h A p q lo hi r b F E L C K J : ℝ)
     (hp : 0 < p) (hq : 0 < q) (hh : 0 < h) (hl : 0 < L) (ha : 0 < A)

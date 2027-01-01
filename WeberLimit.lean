@@ -1,8 +1,13 @@
-import WeberRows
-import WeberCoordinates
-import Mathlib.Topology.Order.OrderClosed
-import Mathlib.Topology.Instances.Real.Lemmas
-import Mathlib.Tactic.FunProp
+module
+
+public import WeberRows
+public import WeberCoordinates
+public import Mathlib.Topology.Order.OrderClosed
+public import Mathlib.Topology.Instances.Real.Lemmas
+public import Mathlib.Tactic.FunProp
+
+@[expose] public section
+
 namespace Weber.Pack
 set_option maxHeartbeats 5000000
 

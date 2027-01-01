@@ -1,5 +1,10 @@
-import WeberModel
-import WeberSharpCase
+module
+
+public import WeberModel
+public import WeberSharpCase
+
+@[expose] public section
+
 namespace Weber.Pack
 set_option maxHeartbeats 5000000
 theorem homog_simple (x y z w h A p q b F : ℝ) :

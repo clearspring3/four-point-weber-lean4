@@ -1,5 +1,10 @@
-import WeberPack
-import Mathlib.Data.Fin.Tuple.Reflection
+module
+
+public import WeberPack
+public import Mathlib.Data.Fin.Tuple.Reflection
+
+@[expose] public section
+
 namespace Weber.Pack
 abbrev Exp := Fin 5 → ℕ
 

@@ -1,4 +1,9 @@
-import WeberBridge
+module
+
+public import WeberBridge
+
+@[expose] public section
+
 namespace Weber.Pack
 
 def negativeYZ {R : Type} [CommRing R] (i j a t r : R) : R :=

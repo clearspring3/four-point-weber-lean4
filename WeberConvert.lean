@@ -1,4 +1,9 @@
-import WeberAlt
+module
+
+public import WeberAlt
+
+@[expose] public section
+
 namespace Weber.Pack
 noncomputable def harm (p q E C J V : ℝ) :=
   let G := 2*(p*q)/(p+q)

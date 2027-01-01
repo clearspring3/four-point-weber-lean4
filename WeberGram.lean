@@ -1,7 +1,12 @@
-import WeberRows
-import WeberProof
-import WeberWeights
-import WeberVector
+module
+
+public import WeberRows
+public import WeberProof
+public import WeberWeights
+public import WeberVector
+
+@[expose] public section
+
 namespace Weber
 open Finset
 open scoped RealInnerProductSpace

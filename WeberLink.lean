@@ -1,5 +1,10 @@
-import WeberGram
-import WeberRealize
+module
+
+public import WeberGram
+public import WeberRealize
+
+@[expose] public section
+
 namespace Weber
 open Finset
 open scoped RealInnerProductSpace

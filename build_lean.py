@@ -15,7 +15,7 @@ def build(root, output, plan):
         source = path.read_text(encoding='utf-8-sig')
         if re.search(r'\b(sorry|admit|axiom|native_decide)\b', source):
             raise ValueError('unexpected proof shortcut in '+name)
-        for dep in re.findall(r'^import (Weber\w+)',source,re.M):
+        for dep in re.findall(r'^public import (Weber\w+)',source,re.M):
             visit(dep)
         active.remove(name)
         print(name,flush=True)

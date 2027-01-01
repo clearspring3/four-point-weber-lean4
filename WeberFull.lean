@@ -1,6 +1,11 @@
-import WeberSorted
-import Mathlib.Data.Fin.Tuple.Sort
-import Mathlib.Analysis.InnerProductSpace.PiL2
+module
+
+public import WeberSorted
+public import Mathlib.Data.Fin.Tuple.Sort
+public import Mathlib.Analysis.InnerProductSpace.PiL2
+
+@[expose] public section
+
 namespace Weber
 open Finset
 open scoped RealInnerProductSpace

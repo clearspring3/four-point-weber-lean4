@@ -1,5 +1,10 @@
-import WeberScale
-import WeberProof
+module
+
+public import WeberScale
+public import WeberProof
+
+@[expose] public section
+
 namespace Weber.Pack
 set_option maxHeartbeats 4000000
 noncomputable def rawAlt (h A b u T Z S p q U V : ℝ) : ℝ :=

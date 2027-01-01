@@ -1,4 +1,9 @@
-import WeberProof
+module
+
+public import WeberProof
+
+@[expose] public section
+
 namespace Weber
 set_option maxHeartbeats 2000000
 

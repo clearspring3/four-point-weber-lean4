@@ -1,1 +1,3 @@
-import WeberDirectional
+module
+
+public import WeberDirectional

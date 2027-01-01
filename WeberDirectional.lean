@@ -1,4 +1,8 @@
-import WeberFull
+module
+
+public import WeberFull
+
+@[expose] public section
 
 namespace Mathoverflow516643
 set_option maxHeartbeats 2000000

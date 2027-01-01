@@ -1,5 +1,10 @@
-import WeberSharp
-import WeberP2XY1
+module
+
+public import WeberSharp
+public import WeberP2XY1
+
+@[expose] public section
+
 namespace Weber.Pack
 set_option maxHeartbeats 4000000
 set_option maxRecDepth 8192

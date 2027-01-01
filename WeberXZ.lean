@@ -1,1 +1,3 @@
-import WeberXZProof
+module
+
+public import WeberXZProof

@@ -1,4 +1,9 @@
-import WeberCoeffs
+module
+
+public import WeberCoeffs
+
+@[expose] public section
+
 namespace Weber.Pack
 set_option maxHeartbeats 4000000
 theorem interpolate (x y z w h A p q lo hi r : ℝ)

@@ -1,4 +1,9 @@
-import WeberRegion
+module
+
+public import WeberRegion
+
+@[expose] public section
+
 namespace Weber
 open Pack
 set_option maxHeartbeats 4000000

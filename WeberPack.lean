@@ -1,9 +1,14 @@
-import Mathlib.Data.Nat.Bitwise
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Ring
-import Mathlib.Basic.Real.Basic
-import Mathlib.Tactic.Positivity
-import Mathlib.Algebra.BigOperators.Ring.Finset
+module
+
+public import Mathlib.Data.Nat.Bitwise
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Ring
+public import Mathlib.Basic.Real.Basic
+public import Mathlib.Tactic.Positivity
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+
+@[expose] public section
+
 open Finset
 namespace Weber.Pack
 

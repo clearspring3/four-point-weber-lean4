@@ -1,6 +1,10 @@
-import WeberPhysical
-import WeberNumerator
-import Mathlib.Tactic.FinCases
+module
+
+public import WeberPhysical
+public import WeberNumerator
+public import Mathlib.Tactic.FinCases
+
+@[expose] public section
 
 namespace Weber
 open Finset

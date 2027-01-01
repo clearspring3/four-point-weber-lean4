@@ -1,4 +1,9 @@
-import WeberHorner
+module
+
+public import WeberHorner
+
+@[expose] public section
+
 namespace Weber.Pack
 set_option maxHeartbeats 20000000
 set_option maxRecDepth 16384

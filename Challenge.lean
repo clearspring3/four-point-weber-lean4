@@ -15,8 +15,12 @@ limitations under the License.
 -/
 -- Adapted from google-deepmind/formal-conjectures PR 13268.
 -- Standalone imports and comparator placeholder, without classification tags.
-import Mathlib.Analysis.InnerProductSpace.PiL2
-import Mathlib.Analysis.Convex.Hull
+module
+
+public import Mathlib.Analysis.InnerProductSpace.PiL2
+public import Mathlib.Analysis.Convex.Hull
+
+@[expose] public section
 
 namespace Mathoverflow516643
 theorem directional_bound :

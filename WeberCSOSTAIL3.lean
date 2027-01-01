@@ -1,5 +1,10 @@
-import WeberSharp
-import WeberSOSTAIL3
+module
+
+public import WeberSharp
+public import WeberSOSTAIL3
+
+@[expose] public section
+
 namespace Weber.Pack
 set_option maxHeartbeats 4000000
 set_option maxRecDepth 8192

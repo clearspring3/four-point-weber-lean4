@@ -1,4 +1,9 @@
-import WeberLink
+module
+
+public import WeberLink
+
+@[expose] public section
+
 namespace Weber
 open Finset
 open scoped RealInnerProductSpace

@@ -1,5 +1,10 @@
-import WeberSlope
-import Mathlib.Analysis.Real.Sqrt
+module
+
+public import WeberSlope
+public import Mathlib.Analysis.Real.Sqrt
+
+@[expose] public section
+
 namespace Weber
 
 theorem endpoint_physical (x y z w K E a b c d : ℝ) (hx : 0 < x)

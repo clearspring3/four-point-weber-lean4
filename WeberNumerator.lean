@@ -1,5 +1,10 @@
-import Mathlib.Tactic.LinearCombination
-import WeberConvert
+module
+
+public import Mathlib.Tactic.LinearCombination
+public import WeberConvert
+
+@[expose] public section
+
 namespace Weber.Pack
 
 theorem cut_clear (x y z h A E F L lo hi r b : ℝ)

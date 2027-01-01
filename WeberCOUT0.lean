@@ -1,5 +1,10 @@
-import WeberSharp
-import WeberOUT0
+module
+
+public import WeberSharp
+public import WeberOUT0
+
+@[expose] public section
+
 namespace Weber.Pack
 set_option maxHeartbeats 4000000
 set_option maxRecDepth 8192

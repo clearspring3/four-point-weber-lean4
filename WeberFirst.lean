@@ -1,7 +1,11 @@
-import WeberMixProof
-import WeberXYProof
-import WeberXZProof
-import WeberYZProof
+module
+
+public import WeberMixProof
+public import WeberXYProof
+public import WeberXZProof
+public import WeberYZProof
+
+@[expose] public section
 
 namespace Weber.Pack
 noncomputable def harmonicPoly (x y z w h A lo hi p q r : Real) : Real :=
